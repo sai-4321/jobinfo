@@ -7,7 +7,7 @@ from pydantic import BaseModel,Field
 from typing import Literal
 #import load_dotenv
 #load_dotenv()
-llm = GoogleGenerativeAI(model="gemini-3-flash-preview", google_api_key="AIzaSyBPLsptf4y1BND754--NG1gnBLYz_LTRLI")
+llm = GoogleGenerativeAI(model="gemini-3-flash-preview", google_api_key="")
 stroutu=StrOutputParser()
 prompt=PromptTemplate(
     template="""
